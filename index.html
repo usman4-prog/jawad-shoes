@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7 Steps Shoes | Premium Footwear</title>
+    <meta name="description" content="7 Steps Shoes - Premium quality footwear for men, women, and children with 21 years of experience.">
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== Dark Mode Toggle Button ===== -->
+    <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- ===== Header / Navigation ===== -->
+    <header class="header" id="top">
+        <div class="container header__container">
+            <!-- Logo that glows -->
+            <a class="logo glow" href="#hero" aria-label="7 Steps Shoes Home">
+                Jawad Luxe <span>Shoes</span>
+            </a>
+
+            <!-- Navigation with dropdown -->
+            <nav class="nav" id="primaryNav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a class="nav__link" href="#hero">Home</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#about">About</a></li>
+                    
+                    <!-- Collection Dropdown -->
+                    <li class="nav__item nav__dropdown">
+                        <a class="nav__link" href="#products">
+                            Collection <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown__menu">
+                            <li><a href="#" data-filter="all">All</a></li>
+                            <li><a href="#" data-filter="men">Men</a></li>
+                            <li><a href="#" data-filter="women">Women</a></li>
+                            <li><a href="#" data-filter="kids">Kids</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav__item"><a class="nav__link" href="#categories">Categories</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#testimonials">Reviews</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Hamburger Menu (for mobile) -->
+            <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== Hero Section ===== -->
+    <section class="hero" id="hero">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">Best In Style Collection</h1>
+                <p class="hero__subtitle">For You<br>We chat The, No Want To Say The Best.<br>But Through 21 Years Of Experience in The Industry</p>
+                <div class="hero__cta">
+                    <a href="#products" class="btn btn--primary">Shop Now</a>
+                    <a href="#about" class="btn btn--ghost">Learn More</a>
+                </div>
+            </div>
+            
+            <!-- Shoe Image Slider -->
+            <div class="hero__slider">
+                <div class="slider__container">
+                    <div class="slider">
+                        <div class="slide active">
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1600&auto=format&fit=crop" alt="Shoe 1">
+                        </div>
+                        <div class="slide">
+                            <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?q=80&w=1600&auto=format&fit=crop" alt="Shoe 2">
+                        </div>
+                        <div class="slide">
+                            <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=1600&auto=format&fit=crop" alt="Shoe 3">
+                        </div>
+                    </div>
+                    <button class="slider-btn prev" aria-label="Previous shoe"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next" aria-label="Next shoe"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+        
+        <a href="#products" class="hero__scroll" aria-label="Scroll down">
+            <i class="fas fa-arrow-down"></i>
+        </a>
+    </section>
+
+    <!-- ===== About Section ===== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section__title">New Office Now</h2>
+            <div class="about__content">
+                <p class="about__text">Our new office is now open! With 21 years of experience, we provide the best quality shoes.</p>
+                <div class="countdown">
+                    <div class="countdown__item">
+                        <span class="countdown__number" id="days">00</span>
+                        <span class="countdown__label">Days</span>
+                    </div>
+                    <div class="countdown__item">
+                        <span class="countdown__number" id="hours">00</span>
+                        <span class="countdown__label">Hours</span>
+                    </div>
+                    <div class="countdown__item">
+                        <span class="countdown__number" id="minutes">00</span>
+                        <span class="countdown__label">Minutes</span>
+                    </div>
+                    <div class="countdown__item">
+                        <span class="countdown__number" id="seconds">00</span>
+                        <span class="countdown__label">Seconds</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Products Section ===== -->
+    <section class="section products" id="products">
+        <div class="container">
+            <h2 class="section__title">Our Products</h2>
+            
+            <div class="filters">
+                <button class="filter__btn active" data-filter="all">All</button>
+                <button class="filter__btn" data-filter="men">Men</button>
+                <button class="filter__btn" data-filter="women">Women</button>
+                <button class="filter__btn" data-filter="kids">Kids</button>
+            </div>
+            
+            <div class="products__grid" id="productsGrid">
+                <!-- Products will be loaded dynamically via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Categories Section ===== -->
+    <section class="section categories" id="categories">
+        <div class="container">
+            <h2 class="section__title">Shop By Category</h2>
+            
+            <div class="categories__grid">
+                <div class="category__card" data-category="men">
+                    <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?q=80&w=1600&auto=format&fit=crop" alt="Men's shoes">
+                    <div class="category__overlay">
+                        <h3>Men</h3>
+                    </div>
+                </div>
+                
+                <div class="category__card" data-category="women">
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=1600&auto=format&fit=crop" alt="Women's shoes">
+                    <div class="category__overlay">
+                        <h3>Women</h3>
+                    </div>
+                </div>
+                
+                <div class="category__card" data-category="kids">
+                    <img src="download.jpg" alt="Kids shoes">
+                    <div class="category__overlay">
+                        <h3>Kids</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Testimonials Section ===== -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section__title">Customer Reviews</h2>
+            
+            <div class="testimonials__grid">
+                <div class="testimonial__card">
+                    <div class="testimonial__content">
+                        <p>"Best quality and design! I've never worn such comfortable shoes before."</p>
+                    </div>
+                    <div class="testimonial__author">
+                        <h4>Ahmed</h4>
+                        <p>Lahore</p>
+                    </div>
+                </div>
+                
+                <div class="testimonial__card">
+                    <div class="testimonial__content">
+                        <p>"Fast delivery and excellent customer service. I would definitely recommend them."</p>
+                    </div>
+                    <div class="testimonial__author">
+                        <h4>Fatima</h4>
+                        <p>Karachi</p>
+                    </div>
+                </div>
+                
+                <div class="testimonial__card">
+                    <div class="testimonial__content">
+                        <p>"My kids love their shoes. The quality is excellent."</p>
+                    </div>
+                    <div class="testimonial__author">
+                        <h4>Ali</h4>
+                        <p>Islamabad</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section__title">Contact Us</h2>
+            
+            <div class="contact__grid">
+                <div class="contact__info">
+                    <h3>Our Address</h3>
+                    <p>Main Market, Lahore, Pakistan</p>
+                    
+                    <div class="contact__details">
+                        <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+                        <p><i class="fas fa-envelope"></i> info@7stepsshoes.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sat: 10am - 8pm</p>
+                    </div>
+                </div>
+                
+                <form class="contact__form" id="contactForm">
+                    <div class="form__group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary">Send</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a class="logo glow" href="#hero"> Jawad Luxe <span>Shoes</span></a>
+                    <p>Providing best quality shoes for 21 years</p>
+                </div>
+                
+                <div class="footer__col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__col">
+                    <h3>Follow Us</h3>
+                    <div class="social__links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2025  Jawad Luxe  Shoes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JavaScript ===== -->
+    <script src="script.js"></script>
+</body>
+</html>
